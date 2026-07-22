@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generator Losowych Cytatów</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Generator Cytatów</h1>
+
+    <div class="quote-box">
+        <p id="quote">Kliknij przycisk, aby wylosować cytat.</p>
+        <h3 id="author"></h3>
+    </div>
+
+    <button id="btn">Nowy cytat</button>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
